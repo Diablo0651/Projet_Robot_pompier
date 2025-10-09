@@ -5,4 +5,5 @@ Le sujet "Robot pompier" avait pour objectif de créer un robot détectant la fl
 **fonctionnement**
 
 -le bouton S0 sert à arrêter le robot
+
 -Le bouton S1 sert à démarrer le robot
